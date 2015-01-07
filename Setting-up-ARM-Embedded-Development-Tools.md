@@ -6,3 +6,7 @@ ST-Link
 
 OpenOCD
 * http://sourceforge.net/projects/openocd/
+
+VIM/Eclipse
+
+GDB
